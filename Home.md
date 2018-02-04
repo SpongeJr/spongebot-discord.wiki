@@ -17,10 +17,12 @@ really rough documentation and style stuff
 Anything on the spongeBot object is (potentially) a ! command. Don't put anything there unless you want the user hitting it.
 
 Command format:
+```
 .cmdGroup: (String) (optional) sets !help category, will appear literally in "Uncategorized" if missing. Capitalize first letter of help groups.
 .do: function(message, [parms]) executes when triggered by !
   message is the Discord.js message object for the message that triggered command, passed along from message handler
   parms should always expect a String
   (and likewise, we should always make life-or-death sure it'll get one)
-.help: (String) Short help, shows in full help page, and shows in `!help command` if .longHelp is missing
+.help: (String) Short help, shows in full help page, and shows in !help command if .longHelp is missing
 .longHelp: (String) (optional) displays in `!help command`. If omitted, .help is used.
+```
