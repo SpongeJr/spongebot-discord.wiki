@@ -2,6 +2,7 @@ really rough documentation and style stuff
 
 # style
 * Tabs not spaces
+* Except when breaking lines, then prefer 2 space indent over flush with last line or indented
 * === not ==
 * Prefer lines <80 chars. length. Tabs only count for like, 2 spaces though.
 * Don't linebreak strings with \
@@ -17,6 +18,8 @@ really rough documentation and style stuff
 Anything on the spongeBot object is (potentially) a ! command. Don't put anything there unless you want the user hitting it.
 
 Command format:
+.timedCmd: {.howOften: int, .gracePeriod: int, .failResponse: String (optional)}
+}
 
 .cmdGroup: (String) (optional) sets !help category, will appear literally in "Uncategorized" if missing. Capitalize first letter of help groups.
 
