@@ -1,6 +1,7 @@
 really rough documentation and style stuff
 
 # style
+* semicolons always (no implicit semicolons: "you're better than that" [Google style guide quote])
 * Tabs not spaces
 * Except when breaking lines, then prefer 2 space indent over flush with last line or indented
 * === not ==
