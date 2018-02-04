@@ -20,7 +20,7 @@ Anything on the spongeBot object is (potentially) a ! command. Don't put anythin
 
 Command format:
 
-.timedCmd: {
+.timedCmd: (optional) {
   .howOften: int,
   .gracePeriod: int,
   .failResponse: String (optional)}
