@@ -18,7 +18,11 @@ really rough documentation and style stuff
 Anything on the spongeBot object is (potentially) a ! command. Don't put anything there unless you want the user hitting it.
 
 Command format:
-.timedCmd: {.howOften: int, .gracePeriod: int, .failResponse: String (optional)}
+
+.timedCmd: {
+  .howOften: int,
+  .gracePeriod: int,
+  .failResponse: String (optional)}
 }
 
 .cmdGroup: (String) (optional) sets !help category, will appear literally in "Uncategorized" if missing. Capitalize first letter of help groups.
